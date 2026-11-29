@@ -23,8 +23,8 @@ void Array::input()
 {
     cout << "enter the quiz score" << endl;
     for (int i = 0; i < 8; i++)
-    {
-        cout << "enter score" << i + 1 << ":";
+     {
+
         cin >> arr[i];
     }
 }
