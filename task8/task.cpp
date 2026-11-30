@@ -57,7 +57,7 @@ float pointer::Findsum(const int *arr, int size)
 
 int main()
 {
-    int arr[] = {3, 9, 6, 9};
+    int arr[] = {3, 9, 6, 9, 8 ,9,4};
     int index, value;
     float sum;
     string choice;
@@ -65,6 +65,8 @@ int main()
     int size = sizeof(arr) / sizeof(arr[0]);
     pointer a(arr, size);
     a.displayValues(arr, size);
+     sum = a.Findsum(arr, size);
+    cout << "\n before  update sum=" << sum << endl;
     cout << "\nwant to update with index then pres y \n";
     cin >> choice;
     if (choice == "y")
@@ -83,11 +85,11 @@ int main()
             cin >> value;
 
             a.updateAt(arr, size, index - 1, value);
+            sum = a.Findsum(arr, size);
+            cout << "\n after update sum=" << sum << endl;
         }
     }
 
-    sum = a.Findsum(arr, size);
-    cout << "\nsum=" << sum << endl;
 
     return 0;
 }
